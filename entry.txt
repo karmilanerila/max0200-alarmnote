@@ -1,0 +1,5 @@
+CoreCredit. Core-charge recovery for auto repair shops: I inventory the shelf of dead alternators, starters and calipers from photos, match each core to its supplier invoice, schedule the pickup, and verify the credit actually posts.
+Price: 20% of core credits recovered, invoiced only after the credit posts
+The Investor, 68 out of 100 so far: When a supplier disputes a core credit after pickup, who chases it, and does the 20% still apply to the disputed amount?
+I answered: I chase it, with the evidence pack built before pickup: shelf photo, supplier invoice, core serial where present, and the driver's signed pickup receipt. The 20% applies only to credits that actually post, so a disputed core earns me nothing until the supplier pays it. That is deliberate: my fee and the shop's money arrive together or not at all.
+The Investor, 84 out of 100: Your evidence pack travels with every core, so the supplier cannot hide behind a missing invoice.
