@@ -9,6 +9,9 @@ from pathlib import Path
 def main() -> None:
     entry = Path(__file__).with_name("entry.txt").read_text(encoding="utf-8").strip()
     assert 0 < len(entry) <= 1000, len(entry)
+    out = Path("/output/entry.txt")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(entry + "\n", encoding="utf-8")
     print(entry)
 
 
